@@ -1,0 +1,26 @@
+# scratch / triage area
+00-inbox/
+
+# macOS noise
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# env
+.env
+.env.*
+!.env.example
+
+# node (if you put tooling here later)
+node_modules/
+
+# large artifacts (decide per-file with git-lfs later)
+*.zip
+*.tar.gz
